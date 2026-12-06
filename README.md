@@ -2,8 +2,8 @@
 
 **Course:** Software Quality Engineering (SQE)
 **Student Name:** Rana Zaeem
-**Registration Number:** `<YOUR-REG-NO>`
-**Semester:** `<YOUR-SEMESTER>`  **Section:** `<YOUR-SECTION>`
+**Registration Number:** `BSE-24F-653`
+**Semester:** `5th evening `  **Section:** `5B`
 **Lab Instructor:** Hassan Raza ([GitHub](https://github.com/Hassan-Raza0))
 
 ## About this repository
